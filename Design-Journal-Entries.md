@@ -2,7 +2,7 @@
 
 I made this prototype to get myself more comfortable with Unity, and I wanted to start with a walking simulator to practice what I learned during the past few weeks. My main concern with this prototype is making players feel different kinds of emotions through a shared universe. I created a small city, a garden and a bloody cave through different aesthetics to express my initial intents. 
 
-I learned a lot through my design process. I know that my strength is building shapes and creating materials on Unity. I need to improve my C# coding skills on Unity. There is poor interactivity in this prototype. I discovered how a particular building process could lead to specific bugs and issues. There were some bugs that I could not fix, which led me to change certain aspects of the simulation. 
+I learned a lot through my design process. I know that my strengths are modeling and shading on Unity. I need to improve my C# coding skills on Unity. There is poor interactivity in this prototype. I discovered how a particular building process could lead to specific bugs and issues. There were some bugs that I could not fix, which led me to change certain aspects of the simulation. 
 
 This prototype helped me to get my Unity basics stronger. 
 
