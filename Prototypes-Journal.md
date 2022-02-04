@@ -1,10 +1,8 @@
-Welcome to the CART315 wiki!
-
-Prototype 01:
+# Prototype 01:
 
 I made this first prototype with the intent to get myself more comfortable with Unity. I wanted to start  with a walking simulator in order to practice what I learned during the past few weeks.  My main concern with this first prototype is how I could make players feel different kind of emotions through a shared universe. I created a small city, a garden and a bloody cave through different aesthetics to express my initial intents. 
 
-Questions to playtesters: 
+## Questions to playtesters: 
 
 1.	Does the first person camera work properly? Does the camera angle and focus are suitable for the game?
 2.	Does the collider bounds and rigid body of the objects work?
