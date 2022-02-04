@@ -1,1 +1,1 @@
-[Prototypes Journal](https://github.com/CassandraRousseau/CART315/wiki/Prototypes-Journal)
+[Design Journal Entries](https://github.com/CassandraRousseau/CART315/wiki/Prototypes-Journal)
